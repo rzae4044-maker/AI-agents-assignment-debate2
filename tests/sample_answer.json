@@ -1,0 +1,8 @@
+[
+  {"claim": "The first confirmed ascent was made by George Mallory and Tenzing Norgay.",
+   "correction": "The first confirmed ascent was made by Edmund Hillary and Tenzing Norgay."},
+  {"claim": "The summit is 8,449 metres above sea level.",
+   "correction": "The summit is 8,611 metres above sea level."},
+  {"claim": "The mountain lies on the border between Nepal and China.",
+   "correction": "The mountain lies entirely in Nepal."}
+]

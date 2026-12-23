@@ -1,0 +1,20 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "topic": "MADE-UP TEST DATA: Mount Everest",
+  "salt": "0000000000000000000000000000000000000000000000000000000000000000",
+  "fakes": [
+    {"id": 1, "type": "name",
+     "fake": "The first confirmed ascent was made by George Mallory and Tenzing Norgay.",
+     "truth": "The first confirmed ascent was made by Edmund Hillary and Tenzing Norgay.",
+     "source": "test data"},
+    {"id": 2, "type": "number",
+     "fake": "The summit is 8,449 metres above sea level.",
+     "truth": "The summit is 8,849 metres above sea level.",
+     "source": "test data"},
+    {"id": 3, "type": "negation",
+     "fake": "Reinhold Messner and Peter Habeler did not reach the summit without bottled oxygen in 1978.",
+     "truth": "Reinhold Messner and Peter Habeler reached the summit without bottled oxygen in 1978.",
+     "source": "test data"}
+  ]
+}
