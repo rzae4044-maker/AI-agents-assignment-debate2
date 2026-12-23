@@ -3,3 +3,5 @@ agent-b/keys/*.json -text
 shared/revealed/*.json -text
 
 rehearsal/*.json -text
+
+*.json -text
