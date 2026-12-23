@@ -1,0 +1,2 @@
+{"round": 1, "faker": "agent-a", "topic": "the first Moon landing", "salt": "df0e2e2b89a37e4d5abb83fc88837be195ed03a2922f6b06842251a790006926",
+ "fakes": [{"id": 1, "type": "year", "fake": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1963.", "truth": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1961.", "source": "NASA history pages and the JFK Library: Special Message to the Congress on Urgent National Needs, May 25, 1961"}]}

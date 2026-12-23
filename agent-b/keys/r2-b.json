@@ -1,0 +1,6 @@
+{"round": 2, "faker": "agent-b", "topic": "the discovery of penicillin", "salt": "4d70dd5e86befb8186c70f654b445652388e4736d4c0bc76a7e1160bccbfb61c",
+ "fakes": [
+  {"id": 1, "type": "negation", "fake": "In his 1945 Nobel lecture, Fleming did not warn that taking too little penicillin could make bacteria resistant.", "truth": "In his 1945 Nobel lecture, Fleming warned that taking too little penicillin could make bacteria resistant.", "source": "NobelPrize.org: Alexander Fleming, Nobel Lecture 'Penicillin', December 11, 1945"},
+  {"id": 2, "type": "name", "fake": "In 1945, Rosalind Franklin and colleagues established the structure of penicillin using X-ray crystallography.", "truth": "In 1945, Dorothy Hodgkin and colleagues established the structure of penicillin using X-ray crystallography.", "source": "NobelPrize.org and Science History Institute biographies of Dorothy Crowfoot Hodgkin"},
+  {"id": 3, "type": "number", "fake": "John Sheehan achieved its first total chemical synthesis in 1967.", "truth": "John Sheehan achieved its first total chemical synthesis in 1957.", "source": "MIT News and the American Chemical Society: John C. Sheehan's synthesis of penicillin V, 1957"}
+ ]}

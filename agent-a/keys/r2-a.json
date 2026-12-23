@@ -1,0 +1,6 @@
+{"round": 2, "faker": "agent-a", "topic": "the discovery of penicillin", "salt": "7334e2ce00f4f9c325b76440b183ccd27072266ba2a3774dcfb516b634b567a6",
+ "fakes": [
+  {"id": 1, "type": "negation", "fake": "Fleming did not find it difficult to isolate and purify the substance in large amounts.", "truth": "Fleming found it difficult to isolate and purify the substance in large amounts.", "source": "Nobel Prize website, Alexander Fleming biography and 1945 Physiology or Medicine presentation material"},
+  {"id": 2, "type": "name", "fake": "Their colleague Norman Haworth devised practical methods for extracting it.", "truth": "Their colleague Norman Heatley devised practical methods for extracting it.", "source": "Encyclopedia entry on Norman Heatley; Sir William Dunn School of Pathology (Oxford) history pages"},
+  {"id": 3, "type": "number", "fake": "Fleming, Florey and Chain shared the 1944 Nobel Prize in Physiology or Medicine.", "truth": "Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine.", "source": "https://www.nobelprize.org/prizes/medicine/1945/summary/"}
+ ]}

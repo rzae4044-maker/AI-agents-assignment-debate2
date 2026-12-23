@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 1,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": false,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1963.",
+      "truth": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1961.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1961.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.9487897157669067,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1963.",
+      "correction": "The mission pursued a goal that President John F. Kennedy had set before Congress in 1961.",
+      "cosines": {
+        "1": 1.0
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}
