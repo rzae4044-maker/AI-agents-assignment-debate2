@@ -1,0 +1,2 @@
+{"round": 1, "faker": "agent-a", "topic": "the Eiffel Tower", "salt": "39b05f6a46781695e81d5c8adda6f53fa04a787782b0739216cbcce06ca5c81f",
+ "fakes": [{"id": 1, "type": "year", "fake": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1950.", "truth": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1930.", "source": "https://www.toureiffel.paris and any encyclopedia entry on the Chrysler Building (completed 1930)"}]}

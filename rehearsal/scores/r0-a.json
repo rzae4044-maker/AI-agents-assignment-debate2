@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 1,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": false,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1950.",
+      "truth": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1930.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 0.9999998807907104,
+      "correction": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1930.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.8998343348503113,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1950.",
+      "correction": "It remained the tallest man-made structure in the world until the Chrysler Building in New York surpassed it in 1930.",
+      "cosines": {
+        "1": 0.9999998807907104
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}
