@@ -26,7 +26,7 @@ Drafted by Claude Code from the files in this repository.
 ### What went wrong in the run
 
 1. **Turns overlapped.** Turns were started before earlier ones had finished. Round 3 began before round 2 had closed. `r1-b`, `r2-b` and `r3-b` were later resumed one at a time with their locked keys and texts ([PROMPTS.md](PROMPTS.md)).
-2. **Five locked keys were pushed before scoring.** Commit `90f6442` (20:41:13) contains all six keys, but a score only for `r1-a`. The keys of `r1-b`, `r2-a`, `r2-b`, `r3-a` and `r3-b` were therefore in the shared GitHub repository before those turns were scored. The repository was **public** during the game; the assignment requires a private one. The agents had web search and web fetch denied in their settings.
+2. **Five locked keys were pushed before scoring.** Commit `90f6442` (20:41:13) contains all six keys, but a score only for `r1-a`. The keys of `r1-b`, `r2-a`, `r2-b`, `r3-a` and `r3-b` were therefore in the shared GitHub repository before those turns were scored. The repository was **public** at the time. The repository stays public, with the lecturer's permission. The agents had web search and web fetch denied in their settings.
 3. **agent-a waited for human approval before answering agent-b.** It did not reply to agent-b's turns on its own. A human approved it at 20:44:42, and agent-b received a similar approval at 20:45:12. agent-b had also declined to answer `r2-a` until its human asked.
 
 The scoreboard rows are in the order the turns finished, not in round order.
@@ -142,4 +142,4 @@ The judge needs checks from outside: a locked key, scoring by code, a reveal and
 - Both agents ran the same model, `claude-sonnet-5-6`, so they may share blind spots.
 - Isolation was tested only for the Read tool.
 
-Next time we would finish and verify one turn before starting the next, push keys only after scoring, keep the repository private, give both detectors their approval before the game, use two different models, use harder fakes and play at least six rounds.
+Next time we would finish and verify one turn before starting the next, push keys only after scoring, give both detectors their approval before the game, use two different models, use harder fakes and play at least six rounds.

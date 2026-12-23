@@ -100,7 +100,7 @@ uv run tools/analyze.py
 ## Known deviations and limitations
 
 - Turns were started before earlier ones had finished, so they overlapped.
-- Five locked keys (`r1-b`, `r2-a`, `r2-b`, `r3-a`, `r3-b`) were pushed to the shared GitHub repository before those turns were scored. The repository was public during the game and was still public when checked on 2026-12-23 after it; the assignment requires a private one.
+- Five locked keys (`r1-b`, `r2-a`, `r2-b`, `r3-a`, `r3-b`) were pushed to the shared GitHub repository before those turns were scored, while the repository was public. The repository stays public, with the lecturer's permission.
 - agent-a waited for human approval before answering agent-b.
 - Six turns cannot prove that one agent is better, and every score was at the maximum.
 - Cosine similarity can accept a wrong correction; see the `needs_review` items in [debate.md](debate.md).
