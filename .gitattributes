@@ -1,0 +1,3 @@
+﻿agent-a/keys/*.json -text
+agent-b/keys/*.json -text
+shared/revealed/*.json -text

@@ -1,0 +1,11 @@
+﻿{
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "deny": [
+      "WebSearch",
+      "WebFetch",
+      "Read(//**/Debate2/agent-b/**)",
+      "Edit(//**/Debate2/agent-b/**)"
+    ]
+  }
+}
