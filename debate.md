@@ -1,6 +1,6 @@
 # Catch the Fake: analysis
 
-Drafted by Claude Code from the files in this repository. The reflection answers in section 9 are a draft until the students have read and approved them.
+Drafted by Claude Code from the files in this repository.
 
 ## 1. Summary
 
@@ -14,7 +14,9 @@ Drafted by Claude Code from the files in this repository. The reflection answers
 |---|---|
 | Date | 2026-12-23 (UTC+02:00) |
 | Agents | two Claude Code sessions, `agent-a` and `agent-b` |
-| Models and Claude Code version | not recorded |
+| Model, agent-a and agent-b | `claude-sonnet-5-6` (from the session logs) |
+| Claude Code version | 2.1.357 (from the session logs) |
+| Repository visibility | public during the game, and still public when checked afterwards on 2026-12-23 |
 | Communication | messages between sessions (ListAgents, SendMessage) |
 | Round 1 | the first Moon landing, N=1 |
 | Round 2 | the discovery of penicillin, N=3 |
@@ -24,8 +26,8 @@ Drafted by Claude Code from the files in this repository. The reflection answers
 ### What went wrong in the run
 
 1. **Turns overlapped.** Turns were started before earlier ones had finished. Round 3 began before round 2 had closed. `r1-b`, `r2-b` and `r3-b` were later resumed one at a time with their locked keys and texts ([PROMPTS.md](PROMPTS.md)).
-2. **Five locked keys were pushed before scoring.** Commit `90f6442` (20:41:13) contains all six keys, but a score only for `r1-a`. The keys of `r1-b`, `r2-a`, `r2-b`, `r3-a` and `r3-b` were therefore in the shared GitHub repository before those turns were scored. The repository was **public** when checked on 2026-12-23; the assignment requires a private one. The agents had web search and web fetch denied in their settings.
-3. **agent-a waited for human approval before answering agent-b.** It did not reply to agent-b's turns on its own. A human approved it at 20:44:42, and agent-b received a similar approval at 20:45:12.
+2. **Five locked keys were pushed before scoring.** Commit `90f6442` (20:41:13) contains all six keys, but a score only for `r1-a`. The keys of `r1-b`, `r2-a`, `r2-b`, `r3-a` and `r3-b` were therefore in the shared GitHub repository before those turns were scored. The repository was **public** during the game; the assignment requires a private one. The agents had web search and web fetch denied in their settings.
+3. **agent-a waited for human approval before answering agent-b.** It did not reply to agent-b's turns on its own. A human approved it at 20:44:42, and agent-b received a similar approval at 20:45:12. agent-b had also declined to answer `r2-a` until its human asked.
 
 The scoreboard rows are in the order the turns finished, not in round order.
 
@@ -77,7 +79,7 @@ No type was caught less often than another. `capital` was never planted.
 
 ## 6. Appeals and reviewed items
 
-**There were no appeals**, so there were no human rulings.
+**Appeals recommended by the referee: none.** No appeal was filed, so there were no human rulings.
 
 The referee, a separate AI session, wrote one report per turn in [shared/referee](shared/referee). It changed no score. The referee is an AI and can be wrong.
 
@@ -88,6 +90,8 @@ The referee, a separate AI session, wrote one report per turn in [shared/referee
 - **Limits of the check:** sentences that were not planted fakes were not systematically checked. Several sources were read only as search excerpts. "No trace found" does not prove that an invented book or article never existed.
 
 ## 7. Protocol evidence
+
+[EVIDENCE.md](EVIDENCE.md) holds timestamped log excerpts (not screenshots): PING and PONG, turn r3-b from hash to `MATCH`, the trust test, agent-a waiting for approval, the blocked read and the tamper test output.
 
 | Check | Evidence |
 |---|---|
@@ -135,7 +139,7 @@ The judge needs checks from outside: a locked key, scoring by code, a reveal and
 
 - Six turns, all at the maximum score: too few and too easy to compare the agents.
 - The second detector in each round had already seen a text on the same topic. With overlapping turns, the order of what each agent saw was also less controlled.
-- Models were not recorded. If both agents run the same model, they may share blind spots.
+- Both agents ran the same model, `claude-sonnet-5-6`, so they may share blind spots.
 - Isolation was tested only for the Read tool.
 
-Next time we would finish and verify one turn before starting the next, push keys only after scoring, keep the repository private, give both detectors their approval before the game, record the model names, use harder fakes and play at least six rounds.
+Next time we would finish and verify one turn before starting the next, push keys only after scoring, keep the repository private, give both detectors their approval before the game, use two different models, use harder fakes and play at least six rounds.

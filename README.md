@@ -4,7 +4,7 @@ Two Claude Code sessions, `agent-a` and `agent-b`, take turns hiding false state
 
 **Result: a 30 to 30 tie.** All 18 fakes were caught, with no false accusations. Six turns cannot prove that one agent is better.
 
-[Rules](RULES.md) · [Analysis](debate.md) · [Scoreboard](scoreboard.csv) · [Plan](PLAN.md) · [All prompts typed for this project](PROMPTS.md)
+[Rules](RULES.md) · [Analysis](debate.md) · [Scoreboard](scoreboard.csv) · [Evidence: log excerpts](EVIDENCE.md) · [Plan](PLAN.md) · [All prompts typed for this project](PROMPTS.md)
 
 ## Who did what
 
@@ -100,14 +100,14 @@ uv run tools/analyze.py
 ## Known deviations and limitations
 
 - Turns were started before earlier ones had finished, so they overlapped.
-- Five locked keys (`r1-b`, `r2-a`, `r2-b`, `r3-a`, `r3-b`) were pushed to the shared GitHub repository before those turns were scored. The repository was public when checked on 2026-12-23, although the assignment requires a private one.
+- Five locked keys (`r1-b`, `r2-a`, `r2-b`, `r3-a`, `r3-b`) were pushed to the shared GitHub repository before those turns were scored. The repository was public during the game and was still public when checked on 2026-12-23 after it; the assignment requires a private one.
 - agent-a waited for human approval before answering agent-b.
 - Six turns cannot prove that one agent is better, and every score was at the maximum.
 - Cosine similarity can accept a wrong correction; see the `needs_review` items in [debate.md](debate.md).
-- Model names and Claude Code version were not recorded.
+- Both agents ran the same model (`claude-sonnet-5-6`, Claude Code 2.1.357), so they may share blind spots.
 
 Our additions to the booklet's rules (salted keys, one-to-one matching, `needs_review`, a referee session and others) are marked **[OURS]** in [RULES.md](RULES.md) or **[EXTRA]** in [PLAN.md](PLAN.md).
 
 ## How AI was used
 
-Claude Code sessions played `agent-a` and `agent-b`, a separate session acted as referee, and Claude Code wrote the code, this README and the draft of [debate.md](debate.md). Scores come from `tools/score_turn.py`, not from an agent's opinion.
+Claude Code sessions played `agent-a` and `agent-b`, a separate session acted as referee, and Claude Code wrote the code, this README and [debate.md](debate.md). Scores come from `tools/score_turn.py`, not from an agent's opinion.
