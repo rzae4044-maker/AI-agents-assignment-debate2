@@ -1,0 +1,173 @@
+{
+  "round": 3,
+  "faker": "agent-b",
+  "N": 5,
+  "caught": 5,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 5,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": true,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "comparison",
+      "fake": "In 1852, the statistician William Farr had reported that cholera killed more people in London's higher districts than in its low-lying ones.",
+      "truth": "In 1852, the statistician William Farr had reported that cholera killed fewer people in London's higher districts than in its low-lying ones.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": true,
+      "review_reasons": [
+        "as similar to the fake as to the truth"
+      ],
+      "claim_cosine": 1.0,
+      "correction": "In 1852, the statistician William Farr had reported that cholera killed more people in London's low-lying districts than in its higher ones.",
+      "truth_cosine": 0.9593518376350403,
+      "fake_cosine": 0.9952212572097778,
+      "outcome": "caught"
+    },
+    {
+      "id": 2,
+      "type": "place",
+      "fake": "That same year, the Italian anatomist Filippo Pacini, working in Vienna, described the microorganism responsible for cholera.",
+      "truth": "That same year, the Italian anatomist Filippo Pacini, working in Florence, described the microorganism responsible for cholera.",
+      "auto_outcome": "caught",
+      "claim_no": 2,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 0.9999998807907104,
+      "correction": "That same year, the Italian anatomist Filippo Pacini, working in Florence, described the microorganism responsible for cholera.",
+      "truth_cosine": 0.9999998807907104,
+      "fake_cosine": 0.9648147821426392,
+      "outcome": "caught"
+    },
+    {
+      "id": 3,
+      "type": "invented_source",
+      "fake": "According to an 1857 article in The Lancet by Dr. Thomas Wetherby, many medical men remained sceptical of Snow's ideas.",
+      "truth": "Many medical men remained sceptical of Snow's ideas.",
+      "auto_outcome": "caught",
+      "claim_no": 3,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0000001192092896,
+      "correction": "Many medical men remained sceptical of Snow's ideas.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.7931180000305176,
+      "outcome": "caught"
+    },
+    {
+      "id": 4,
+      "type": "plausible_number",
+      "fake": "Snow died in London in 1858 at the age of 52.",
+      "truth": "Snow died in London in 1858 at the age of 45.",
+      "auto_outcome": "caught",
+      "claim_no": 4,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "Snow died in London in 1858 at the age of 45.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.9572826623916626,
+      "outcome": "caught"
+    },
+    {
+      "id": 5,
+      "type": "cause_effect",
+      "fake": "The Great Stink of 1858 was caused by Parliament's decision to fund Joseph Bazalgette's new sewer system.",
+      "truth": "The Great Stink of 1858 caused Parliament to decide to fund Joseph Bazalgette's new sewer system.",
+      "auto_outcome": "caught",
+      "claim_no": 5,
+      "needs_review": true,
+      "review_reasons": [
+        "as similar to the fake as to the truth"
+      ],
+      "claim_cosine": 1.0,
+      "correction": "Parliament's decision to fund Joseph Bazalgette's new sewer system was caused by the Great Stink of 1858.",
+      "truth_cosine": 0.9728716611862183,
+      "fake_cosine": 0.9912289381027222,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "In 1852, the statistician William Farr had reported that cholera killed more people in London's higher districts than in its low-lying ones.",
+      "correction": "In 1852, the statistician William Farr had reported that cholera killed more people in London's low-lying districts than in its higher ones.",
+      "cosines": {
+        "1": 1.0,
+        "2": 0.44025832414627075,
+        "3": 0.2345840334892273,
+        "4": 0.23799675703048706,
+        "5": 0.34990304708480835
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 2,
+      "claim": "That same year, the Italian anatomist Filippo Pacini, working in Vienna, described the microorganism responsible for cholera.",
+      "correction": "That same year, the Italian anatomist Filippo Pacini, working in Florence, described the microorganism responsible for cholera.",
+      "cosines": {
+        "1": 0.44025832414627075,
+        "2": 0.9999998807907104,
+        "3": 0.13548532128334045,
+        "4": 0.06259587407112122,
+        "5": 0.2546570301055908
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 3,
+      "claim": "According to an 1857 article in The Lancet by Dr. Thomas Wetherby, many medical men remained sceptical of Snow's ideas.",
+      "correction": "Many medical men remained sceptical of Snow's ideas.",
+      "cosines": {
+        "1": 0.2345840334892273,
+        "2": 0.13548532128334045,
+        "3": 1.0000001192092896,
+        "4": 0.372322678565979,
+        "5": 0.2559378147125244
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 4,
+      "claim": "Snow died in London in 1858 at the age of 52.",
+      "correction": "Snow died in London in 1858 at the age of 45.",
+      "cosines": {
+        "1": 0.23799675703048706,
+        "2": 0.06259587407112122,
+        "3": 0.372322678565979,
+        "4": 1.0,
+        "5": 0.24907809495925903
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 5,
+      "claim": "The Great Stink of 1858 was caused by Parliament's decision to fund Joseph Bazalgette's new sewer system.",
+      "correction": "Parliament's decision to fund Joseph Bazalgette's new sewer system was caused by the Great Stink of 1858.",
+      "cosines": {
+        "1": 0.34990304708480835,
+        "2": 0.2546570301055908,
+        "3": 0.2559378147125244,
+        "4": 0.24907809495925903,
+        "5": 1.0
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}

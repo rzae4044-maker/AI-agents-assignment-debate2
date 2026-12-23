@@ -1,0 +1,2 @@
+{"round": 1, "faker": "agent-b", "topic": "the first Moon landing", "salt": "5d99815d959fc874156a4bf691de8e9045e1f2964d13a5b681a7070242d1b739",
+ "fakes": [{"id": 1, "type": "year", "fake": "Buzz Aldrin had first flown into space on Gemini 12 in 1965.", "truth": "Buzz Aldrin had first flown into space on Gemini 12 in 1966.", "source": "NASA history pages: Gemini XII mission, flown November 11-15, 1966, with James Lovell and Buzz Aldrin"}]}

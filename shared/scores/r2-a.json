@@ -1,0 +1,105 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "N": 3,
+  "caught": 3,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 3,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": false,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "negation",
+      "fake": "Fleming did not find it difficult to isolate and purify the substance in large amounts.",
+      "truth": "Fleming found it difficult to isolate and purify the substance in large amounts.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "Fleming found it difficult to isolate and purify the substance in large amounts.",
+      "truth_cosine": 1.0000001192092896,
+      "fake_cosine": 0.6246534585952759,
+      "outcome": "caught"
+    },
+    {
+      "id": 2,
+      "type": "name",
+      "fake": "Their colleague Norman Haworth devised practical methods for extracting it.",
+      "truth": "Their colleague Norman Heatley devised practical methods for extracting it.",
+      "auto_outcome": "caught",
+      "claim_no": 2,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "Their colleague Norman Heatley devised practical methods for extracting it.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.6767834424972534,
+      "outcome": "caught"
+    },
+    {
+      "id": 3,
+      "type": "number",
+      "fake": "Fleming, Florey and Chain shared the 1944 Nobel Prize in Physiology or Medicine.",
+      "truth": "Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine.",
+      "auto_outcome": "caught",
+      "claim_no": 3,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.9794782400131226,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "Fleming did not find it difficult to isolate and purify the substance in large amounts.",
+      "correction": "Fleming found it difficult to isolate and purify the substance in large amounts.",
+      "cosines": {
+        "1": 1.0,
+        "2": 0.21623088419437408,
+        "3": 0.33837980031967163
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 2,
+      "claim": "Their colleague Norman Haworth devised practical methods for extracting it.",
+      "correction": "Their colleague Norman Heatley devised practical methods for extracting it.",
+      "cosines": {
+        "1": 0.21623088419437408,
+        "2": 1.0,
+        "3": 0.1283024251461029
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 3,
+      "claim": "Fleming, Florey and Chain shared the 1944 Nobel Prize in Physiology or Medicine.",
+      "correction": "Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine.",
+      "cosines": {
+        "1": 0.33837980031967163,
+        "2": 0.1283024251461029,
+        "3": 1.0
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}

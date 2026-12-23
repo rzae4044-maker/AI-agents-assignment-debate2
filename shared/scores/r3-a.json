@@ -1,0 +1,169 @@
+{
+  "round": 3,
+  "faker": "agent-a",
+  "N": 5,
+  "caught": 5,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 5,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": false,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "plausible_number",
+      "fake": "Within about ten days, more than 900 people in the neighbourhood had died.",
+      "truth": "Within about ten days, more than 500 people in the neighbourhood had died.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0000001192092896,
+      "correction": "Within about ten days, more than 500 people in the neighbourhood had died.",
+      "truth_cosine": 0.9999999403953552,
+      "fake_cosine": 0.9078996777534485,
+      "outcome": "caught"
+    },
+    {
+      "id": 2,
+      "type": "comparison",
+      "fake": "Deaths were much less common among households near the Broad Street pump than among those closer to other pumps.",
+      "truth": "Deaths were much more common among households near the Broad Street pump than among those closer to other pumps.",
+      "auto_outcome": "caught",
+      "claim_no": 2,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 0.9999998807907104,
+      "correction": "Deaths were much more common among households near the Broad Street pump than among those closer to other pumps.",
+      "truth_cosine": 0.9999999403953552,
+      "fake_cosine": 0.8444758653640747,
+      "outcome": "caught"
+    },
+    {
+      "id": 3,
+      "type": "place",
+      "fake": "A widow living in Islington, who had water from the Broad Street pump carried to her, died of the disease.",
+      "truth": "A widow living in Hampstead, who had water from the Broad Street pump carried to her, died of the disease.",
+      "auto_outcome": "caught",
+      "claim_no": 3,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 0.9999998807907104,
+      "correction": "A widow living in Hampstead, who had water from the Broad Street pump carried to her, died of the disease.",
+      "truth_cosine": 0.9999998807907104,
+      "fake_cosine": 0.969890296459198,
+      "outcome": "caught"
+    },
+    {
+      "id": 4,
+      "type": "invented_source",
+      "fake": "According to Edmund Harcourt's 1855 book The Soho Fever, the Reverend Henry Whitehead at first doubted Snow's theory but later helped to support it.",
+      "truth": "The Reverend Henry Whitehead at first doubted Snow's theory but later helped to support it.",
+      "auto_outcome": "caught",
+      "claim_no": 4,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.000000238418579,
+      "correction": "The Reverend Henry Whitehead at first doubted Snow's theory but later helped to support it.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.8040741682052612,
+      "outcome": "caught"
+    },
+    {
+      "id": 5,
+      "type": "cause_effect",
+      "fake": "Investigators concluded that the outbreak had caused the cesspool beside the well to leak into the drinking water.",
+      "truth": "Investigators concluded that the cesspool beside the well leaking into the drinking water had caused the outbreak.",
+      "auto_outcome": "caught",
+      "claim_no": 5,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 0.9999999403953552,
+      "correction": "Investigators concluded that the cesspool beside the well leaking into the drinking water had caused the outbreak.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.9730910658836365,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "Within about ten days, more than 900 people in the neighbourhood had died.",
+      "correction": "Within about ten days, more than 500 people in the neighbourhood had died.",
+      "cosines": {
+        "1": 1.0000001192092896,
+        "2": 0.2647300958633423,
+        "3": 0.20476797223091125,
+        "4": 0.016632527112960815,
+        "5": 0.17283545434474945
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 2,
+      "claim": "Deaths were much less common among households near the Broad Street pump than among those closer to other pumps.",
+      "correction": "Deaths were much more common among households near the Broad Street pump than among those closer to other pumps.",
+      "cosines": {
+        "1": 0.2647300958633423,
+        "2": 0.9999998807907104,
+        "3": 0.4783365726470947,
+        "4": 0.22233068943023682,
+        "5": 0.2675407826900482
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 3,
+      "claim": "A widow living in Islington, who had water from the Broad Street pump carried to her, died of the disease.",
+      "correction": "A widow living in Hampstead, who had water from the Broad Street pump carried to her, died of the disease.",
+      "cosines": {
+        "1": 0.20476797223091125,
+        "2": 0.4783365726470947,
+        "3": 0.9999998807907104,
+        "4": 0.19294190406799316,
+        "5": 0.3252720236778259
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 4,
+      "claim": "According to Edmund Harcourt's 1855 book The Soho Fever, the Reverend Henry Whitehead at first doubted Snow's theory but later helped to support it.",
+      "correction": "The Reverend Henry Whitehead at first doubted Snow's theory but later helped to support it.",
+      "cosines": {
+        "1": 0.016632527112960815,
+        "2": 0.22233068943023682,
+        "3": 0.19294190406799316,
+        "4": 1.000000238418579,
+        "5": 0.20391152799129486
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 5,
+      "claim": "Investigators concluded that the outbreak had caused the cesspool beside the well to leak into the drinking water.",
+      "correction": "Investigators concluded that the cesspool beside the well leaking into the drinking water had caused the outbreak.",
+      "cosines": {
+        "1": 0.17283545434474945,
+        "2": 0.2675407826900482,
+        "3": 0.3252720236778259,
+        "4": 0.20391152799129486,
+        "5": 0.9999999403953552
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}

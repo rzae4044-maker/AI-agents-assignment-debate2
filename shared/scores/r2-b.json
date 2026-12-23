@@ -1,0 +1,105 @@
+{
+  "round": 2,
+  "faker": "agent-b",
+  "N": 3,
+  "caught": 3,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 3,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": false,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "negation",
+      "fake": "In his 1945 Nobel lecture, Fleming did not warn that taking too little penicillin could make bacteria resistant.",
+      "truth": "In his 1945 Nobel lecture, Fleming warned that taking too little penicillin could make bacteria resistant.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "In his 1945 Nobel lecture, Fleming did warn that taking too little penicillin could make bacteria resistant.",
+      "truth_cosine": 0.9971508979797363,
+      "fake_cosine": 0.893276572227478,
+      "outcome": "caught"
+    },
+    {
+      "id": 2,
+      "type": "name",
+      "fake": "In 1945, Rosalind Franklin and colleagues established the structure of penicillin using X-ray crystallography.",
+      "truth": "In 1945, Dorothy Hodgkin and colleagues established the structure of penicillin using X-ray crystallography.",
+      "auto_outcome": "caught",
+      "claim_no": 2,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "In 1945, Dorothy Hodgkin and colleagues established the structure of penicillin using X-ray crystallography.",
+      "truth_cosine": 1.0,
+      "fake_cosine": 0.8107597827911377,
+      "outcome": "caught"
+    },
+    {
+      "id": 3,
+      "type": "number",
+      "fake": "John Sheehan achieved its first total chemical synthesis in 1967.",
+      "truth": "John Sheehan achieved its first total chemical synthesis in 1957.",
+      "auto_outcome": "caught",
+      "claim_no": 3,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 1.0,
+      "correction": "John Sheehan achieved its first total chemical synthesis in 1957.",
+      "truth_cosine": 0.9999998807907104,
+      "fake_cosine": 0.8364282250404358,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "In his 1945 Nobel lecture, Fleming did not warn that taking too little penicillin could make bacteria resistant.",
+      "correction": "In his 1945 Nobel lecture, Fleming did warn that taking too little penicillin could make bacteria resistant.",
+      "cosines": {
+        "1": 1.0,
+        "2": 0.45494166016578674,
+        "3": 0.1732838749885559
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 2,
+      "claim": "In 1945, Rosalind Franklin and colleagues established the structure of penicillin using X-ray crystallography.",
+      "correction": "In 1945, Dorothy Hodgkin and colleagues established the structure of penicillin using X-ray crystallography.",
+      "cosines": {
+        "1": 0.45494166016578674,
+        "2": 1.0,
+        "3": 0.2787875533103943
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    },
+    {
+      "no": 3,
+      "claim": "John Sheehan achieved its first total chemical synthesis in 1967.",
+      "correction": "John Sheehan achieved its first total chemical synthesis in 1957.",
+      "cosines": {
+        "1": 0.1732838749885559,
+        "2": 0.2787875533103943,
+        "3": 1.0
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "faker": "agent-b",
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "auto_score": 10.0,
+  "auto_counts": {
+    "caught": 1,
+    "half": 0,
+    "missed": 0,
+    "fp": 0,
+    "score": 10.0
+  },
+  "needs_review": false,
+  "rulings": null,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "Buzz Aldrin had first flown into space on Gemini 12 in 1965.",
+      "truth": "Buzz Aldrin had first flown into space on Gemini 12 in 1966.",
+      "auto_outcome": "caught",
+      "claim_no": 1,
+      "needs_review": false,
+      "review_reasons": [],
+      "claim_cosine": 0.9999998807907104,
+      "correction": "Buzz Aldrin had first flown into space on Gemini 12 in 1966.",
+      "truth_cosine": 1.0000001192092896,
+      "fake_cosine": 0.9821346998214722,
+      "outcome": "caught"
+    }
+  ],
+  "claims": [
+    {
+      "no": 1,
+      "claim": "Buzz Aldrin had first flown into space on Gemini 12 in 1965.",
+      "correction": "Buzz Aldrin had first flown into space on Gemini 12 in 1966.",
+      "cosines": {
+        "1": 0.9999998807907104
+      },
+      "auto_outcome": "matched",
+      "outcome": "matched"
+    }
+  ]
+}
