@@ -272,3 +272,86 @@ and add one scoreboard row. Finish only when agent-a confirms the
 hash. If something blocks you, tell me exactly what it is.
 
 ```
+
+## 2026-12-23 20:56:47 UTC+02:00 — referee (225a8059)
+
+```text
+
+
+You are the REFEREE. Read RULES.md and PLAN.md sections 8.0 and
+8.4. For all six turns, use only the revealed keys, texts and
+answers first: label each fake caught, half or missed. Only then
+open shared\scores and compare. Check on the web, with source
+links, every fake, truth, false accusation and needs_review item.
+Write one report per turn in shared\referee\. Do not change any
+score. End with a short list of recommended appeals, or "none".
+
+```
+
+## 2026-12-23 20:58:39 UTC+02:00 — tools\analyze.py scoreboard analysis (d37218be)
+
+```text
+
+
+Read PLAN.md sections 4, 5.5 and 10.1-10.2. This folder is
+Debate2. Build tools\analyze.py (max 150 lines, split if needed)
+with tests. Run it on the real scoreboard. Create debate.png,
+keeping both agents visible if their scores are equal. Show the
+precision/recall, fake-type and p-value tables. Change no game
+files and nothing in shared\referee. Do not commit.
+
+```
+
+## 2026-12-23 21:02:04 UTC+02:00 — tools\analyze.py scoreboard analysis (d37218be)
+
+```text
+
+
+Read PLAN.md sections 9, 10.3, 10.5 and 11, and the referee
+reports. Write debate.md and complete README.md using only real
+project files. Answer all five reflection questions. Disclose:
+- turns were started before earlier ones finished, so they
+  overlapped, and five locked keys were pushed to the private
+  repo before scoring;
+- agent-a waited for human approval before answering agent-b;
+- six turns cannot prove that one agent is better.
+Embed debate.png and every file in screenshots\ with captions.
+In "who did what", leave my partner's part as "to be added".
+Never invent anything. List what is missing. Do not commit.
+
+```
+
+## 2026-12-23 21:10:13 UTC+02:00 — tools\analyze.py scoreboard analysis (d37218be)
+
+```text
+
+
+Read my Claude Code session logs in ~\.claude\projects for the
+agent-a and agent-b sessions of this project. Write EVIDENCE.md
+with short, exact excerpts, each with its timestamp and session:
+1. agent-a and agent-b finding each other, PING and PONG
+2. r3-b: hash sent, then text, JSON answer, score, key, MATCH
+3. the trust test, and agent-a waiting for human approval
+4. the blocked attempt to read the other agent's folder
+Run the tamper test on rehearsal\ and add its real output.
+Copy text exactly, mark cuts with [...], and call these "log
+excerpts", not screenshots. If something isn't in the logs, say so.
+Leave out tokens, emails and personal paths.
+
+Then:
+- link EVIDENCE.md from README.md and debate.md section 7;
+- add the exact model names and Claude Code version from the logs
+  to debate.md section 2;
+- run "gh repo view --json visibility" if gh is available, and
+  state the repo's current visibility correctly, noting that it
+  was public during the game;
+- list the referee's recommended appeals, or say "none".
+Do not commit. Show me only the appeals and what is still missing.
+
+```
+
+## 2026-12-23 21:12:56 UTC+02:00 — tools\analyze.py scoreboard analysis (d37218be)
+
+```text
+I approve the reflection answers, remove the draft note.
+```
