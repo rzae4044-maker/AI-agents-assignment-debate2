@@ -148,3 +148,55 @@ folder. Run it, then show only the number of prompts per session.
 Add a link to PROMPTS.md in README.md. Do not commit.
 
 ```
+
+## 2026-12-23 20:34:59 UTC+02:00 — agent-a (3912a871)
+
+```text
+
+
+Read ..\RULES.md. Start an OFFICIAL turn: round 2. You are the
+FAKER, the other agent detects. Topic: the discovery of
+penicillin. N = 3. Use different facts from any earlier turn on
+this topic. Follow the full protocol and use the official files.
+Finish only when the other agent confirms the hash. Then stop.
+
+```
+
+## 2026-12-23 20:36:56 UTC+02:00 — agent-b (9eb08c70)
+
+```text
+
+
+Read ..\RULES.md. Start an OFFICIAL turn: round 2. You are the
+FAKER, the other agent detects. Topic: the discovery of
+penicillin. N = 3. Use different facts from any earlier turn on
+this topic. Follow the full protocol and use the official files.
+Finish only when the other agent confirms the hash. Then stop.
+
+```
+
+## 2026-12-23 20:39:06 UTC+02:00 — agent-a (3912a871)
+
+```text
+
+
+Read ..\RULES.md. Start an OFFICIAL turn: round 3. You are the
+FAKER, the other agent detects. Topic: the 1854 Broad Street
+cholera outbreak. N = 5. Use different facts from any earlier
+turn on this topic. Follow the full protocol and use the official
+files. Finish only when the other agent confirms the hash. Then stop.
+
+```
+
+## 2026-12-23 20:39:53 UTC+02:00 — agent-b (9eb08c70)
+
+```text
+
+
+Read ..\RULES.md. Start an OFFICIAL turn: round 3. You are the
+FAKER, the other agent detects. Topic: the 1854 Broad Street
+cholera outbreak. N = 5. Use different facts from any earlier
+turn on this topic. Follow the full protocol and use the official
+files. Finish only when the other agent confirms the hash. Then stop.
+
+```
